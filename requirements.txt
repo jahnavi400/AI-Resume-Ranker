@@ -1,0 +1,6 @@
+Flask
+pandas
+numpy
+scikit-learn
+spacy
+PyMuPDF==1.22.6  # optional, used if present to extract text from PDFs

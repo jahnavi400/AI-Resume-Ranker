@@ -1,0 +1,2 @@
+Software Engineer with 3+ years experience in Python, machine learning, REST APIs, SQL, and cloud deployment (AWS/GCP). 
+Responsibilities: build scalable backend systems, productionize ML models, write clean code and automated tests.
